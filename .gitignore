@@ -1,0 +1,25 @@
+# Local-only mirrors from earlier setup (large; not part of the app)
+backup-mixed-*/
+backend-core-source-*/
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.template
+
+# Next.js
+.next/
+out/
+
+# Medusa / tooling
+.turbo/
+dist/
+.cache/
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
